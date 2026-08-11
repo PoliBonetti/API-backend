@@ -1,8 +1,8 @@
 <?php
 
 $servidor = 'localhost';
-$porta = '8080';
-$banco = 'investimind';
+$porta = '3306';
+$banco = 'investmind';
 $usuario = 'root';
 $senha = '12345678';
 

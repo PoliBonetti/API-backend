@@ -1,6 +1,6 @@
 <?php
 
-    class AlertaControler {
+    class AlertaController {
 
         private PDO $pdo;
 
@@ -41,7 +41,7 @@
                 $tipoAlerta = 'COMPRA';
             }
 
-            $sql = "INSERT INTO alertas (codigo_ativo, preco_alvo, tipo) VALUES (:codigo_ativo, :preco_alvo, :tipo_alerta, 'PENDENTE')";
+            $sql = "INSERT INTO alertas (codigo_ativo, preco_alvo, tipo_alerta) VALUES (:codigo_ativo, :preco_alvo, :tipo_alerta)";
 
             try {
 

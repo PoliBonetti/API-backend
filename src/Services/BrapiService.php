@@ -7,7 +7,7 @@
         // #region 2. Método para buscar cotações de ações...
 
         public function buscarCotacao(string $tickers): array{
-            $url = "{$this->baseUrl}/quote/{$tickers}?token={$this->token}"
+            $url = "{$this->baseUrl}/quote/{$tickers}?token={$this->token}";
 
             $ch = curl_init();
             curl_setopt($ch, CURLOPT_URL, $url);

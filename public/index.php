@@ -20,6 +20,7 @@ $path = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
 $alertaController = new AlertaController($pdo);
 $brapiService = new BrapiService();
 
+//GET /api/cotacao?ticker=PETR4
 if($method === 'GET' && $path === '/api/cotacao'){
     $ticker = $_GET ['ticker'] ?? 'PETR4';
     $dados = $brapiService->BuscarCotacao($ticker);

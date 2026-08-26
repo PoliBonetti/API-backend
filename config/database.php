@@ -1,6 +1,6 @@
 <?php
 
-$servidor = 'localhost';
+$servidor = '127.0.0.1';
 $porta = '3306';
 $banco = 'investmind';
 $usuario = 'root';
